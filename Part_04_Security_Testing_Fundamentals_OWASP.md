@@ -472,7 +472,7 @@ immediately, everything works) never finds out. A tester who deliberately holds 
 token past its claimed expiry and replays it is the one who catches a server that
 silently never expires anything.
 
-→ Reference: <a href="https://github.com/ghanendra-sdet/payment-load-simulation-suite" target="_blank" rel="noopener noreferrer">payment-load-simulation-suite</a>
+→ Reference: payment-load-simulation-suite (private repository)
 
 There's a second, subtler token-handling risk visible in the same system: **parallel
 mode deliberately fetches a fresh token per concurrent run**, specifically because the

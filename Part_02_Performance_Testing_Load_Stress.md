@@ -460,7 +460,7 @@ there was never more than one live request per token at once. Only genuine concu
 exposed the bug, which is precisely why load testing has to model real concurrent
 traffic and not just "the same requests, one after another, faster."
 
-→ Reference: <a href="https://github.com/ghanendra-sdet/payment-load-simulation-suite" target="_blank" rel="noopener noreferrer">payment-load-simulation-suite</a>
+→ Reference: payment-load-simulation-suite (private repository)
 
 ### Scenario 2 — 40 merchants, 180,000 transactions, a 3-hour soak inside a load test
 
