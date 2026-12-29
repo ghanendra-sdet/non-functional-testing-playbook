@@ -36,12 +36,23 @@ Full breakdown: [`00_Table_of_Contents.md`](00_Table_of_Contents.md)
 
 ## Running locally
 
-No build step — it's a static SPA.
+No build step — it's a static SPA. It does need a local web server: the page loads
+each part's Markdown file with `fetch()`, and browsers block that when `index.html`
+is opened straight from disk (`file://`).
+
+Pick whichever you have installed:
 
 ```bash
+# Python
 python3 -m http.server 8000
 # open http://localhost:8000
+
+# Node.js
+npx serve
+# open http://localhost:3000
 ```
+
+Or, in VS Code, install the **Live Server** extension and click **Go Live**.
 
 ## License
 
