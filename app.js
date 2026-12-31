@@ -154,7 +154,11 @@ function slugify(text) {
 
 // Custom heading generator to enforce precise slugify ID naming
 renderer.heading = function(text, level) {
-  const cleanText = text.replace(/<[^>]*>/g, ''); // strip HTML tags
+  // Strip HTML tags, then undo marked's entity escaping ("&" arrives as "&amp;",
+  // "'" as "&#39;"), so ids match GitHub's: "A & B" -> "a--b", not "a-amp-b".
+  const cleanText = text
+    .replace(/<[^>]*>/g, '')
+    .replace(/&(amp|lt|gt|quot|#39);/g, '');
   const id = slugify(cleanText);
   return `<h${level} id="${id}">${text}</h${level}>`;
 };
